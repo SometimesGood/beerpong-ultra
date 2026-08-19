@@ -72,18 +72,29 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Blokker neste mål av motstander.",
   },
   {
+    id: "minusBall",
+    category: "defense",
+    title: "En ball mindre",
+    description: "Motstander må kaste med en ball mindre.",
+  },
+  {
+    id: "BurritoDefense",
+    category: "defense",
+    title: "Burrito!!!",
+    description: "Putt to burrito i en av dine kopper. Motstander må treffe burrito for å fjerne burrito.",
+  },
+  {
+    id: "VAR",
+    category: "defense",
+    title: "VAR",
+    description: "Neste kast hvor motstander treffer må gjennomgåes av VAR. Den blir annulert og motstander må kaste på nytt.",
+  },
+  {
     id: "one-up",
     category: "defense",
     title: "Ekstra kopp",
     englishTitle: "One up!",
     description: "Få en ekstra kopp.",
-  },
-  {
-    id: "rewind",
-    category: "chaos",
-    title: "Tilbakespoling",
-    englishTitle: "Rewind",
-    description: "Angre motstanders siste treff.",
   },
   {
     id: "jackpot",
@@ -93,6 +104,13 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
       "Treffer du koppen motstander peker på, vinn en ekstra kopp ned.",
   },
   {
+    id: "duell",
+    category: "chaos",
+    title: "Duell",
+    description:
+      "Cowboy-duell. Ta hver deres burrito og dra til gangen. Stå rygg mot rygg og gå fra hverandre. Når timer slår alarm, snu dere og kast på hverandre. Første mann som treffer motstander får fjerne en kopp.",
+  },
+  {
     id: "steal",
     category: "chaos",
     title: "Stjel",
@@ -100,33 +118,32 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Stjel motstanders ball i 1 runde.",
   },
   {
-    id: "trade",
+    id: "backwards-throw",
     category: "chaos",
-    title: "Bytte",
-    englishTitle: "Trade",
-    description:
-      "Trekk nytt kort og velg om du vil bytte neste kort med motstander uten å se det. De må godta.",
+    title: "Baklengs kast",
+    description: "Neste kast må kastes baklengs. Ryggen mot bordet.",
   },
+
   {
     id: "challenge-leader",
     category: "chaos",
-    title: "Utfordre lederen",
+    title: "Utfordre",
     englishTitle: "Challenge the leader",
-    description: "1v1-duell mot Leo. Første mann til en kopp nede.",
+    description: "1v1-duell mot en bestemt motstander. Første mann til en kopp nede.",
   },
   {
     id: "formation",
     category: "chaos",
     title: "Formasjon",
     englishTitle: "Formation",
-    description: "Endre koppformasjon på egne kopper.",
+    description: "Endre koppformasjon på egne kopper. Kopper må røre hverandre.",
   },
   {
     id: "wager",
     category: "chaos",
     title: "Veddemål",
     englishTitle: "Wager",
-    description: "Vedd på at personen bommer = 1 ekstra kopp ned.",
+    description: "Velg to tall mellom 1 og 6. Be motstander kaste to terninger. Om tallene ikke er de du sa så mister motstander 1 kopp. Treffer personen riktig mister du 1 kopp.",
   },
   {
     id: "color-only",
@@ -148,6 +165,20 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     title: "Sitt",
     englishTitle: "Sit",
     description: "Motstander må sitte og kaste neste runde.",
+  },
+  {
+    id: "bounce-debuff",
+    category: "debuff",
+    title: "5-sprett",
+    englishTitle: "5-bounce",
+    description: "Motstander må kaste ballen med 5 sprett for at den skal score.",
+  },
+  {
+    id: "distanceshooting",
+    category: "debuff",
+    title: "Langkast",
+    englishTitle: "Distance shooting",
+    description: "Motstander må kaste ballen fra 2 meter lengre bort og fra siden.",
   },
 ];
 

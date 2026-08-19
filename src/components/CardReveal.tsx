@@ -57,12 +57,18 @@ export const CardReveal = ({ card, onUsed, onReturn }: CardRevealProps) => {
         >
           <div
             className={cn(
-              "card-face card-face-back flex flex-col items-center justify-center bg-gradient-to-b p-6 text-white",
+              "card-face card-face-back flex flex-col items-center justify-center border-4 border-white p-6",
               theme.pile,
               theme.pattern,
+              theme.ink,
             )}
           >
-            <p className="font-display text-sm uppercase tracking-[0.4em] text-white/80">
+            <p
+              className={cn(
+                "font-display text-sm uppercase tracking-[0.4em]",
+                theme.inkMuted,
+              )}
+            >
               {label}
             </p>
             <p className="mt-6 font-display text-5xl tracking-wide">?</p>

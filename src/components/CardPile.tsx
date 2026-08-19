@@ -59,36 +59,49 @@ export const CardPile = ({
       <span
         aria-hidden="true"
         className={cn(
-          "absolute inset-x-6 top-5 h-full rounded-2xl bg-black/25",
+          "absolute inset-x-6 top-5 h-full rounded-2xl opacity-70",
+          theme.pile,
           count < 2 && "hidden",
         )}
       />
       <span
         aria-hidden="true"
         className={cn(
-          "absolute inset-x-4 top-3 h-full rounded-2xl bg-black/20",
+          "absolute inset-x-4 top-3 h-full rounded-2xl opacity-85",
+          theme.pile,
           count < 3 && "hidden",
         )}
       />
       <span
         className={cn(
-          "relative flex h-full w-full flex-col items-center justify-between overflow-hidden rounded-2xl bg-gradient-to-b p-4 text-white shadow-2xl",
+          "relative flex h-full w-full flex-col items-center justify-between overflow-hidden rounded-2xl border-4 border-white p-4 shadow-2xl",
           theme.pile,
           theme.pattern,
           theme.glow,
+          theme.ink,
           isEmpty && "opacity-40 grayscale",
         )}
       >
-        <span className="font-display text-xs uppercase tracking-[0.35em] text-white/80">
+        <span
+          className={cn(
+            "font-display text-xs uppercase tracking-[0.35em]",
+            theme.inkMuted,
+          )}
+        >
           {label}
         </span>
         <span className="flex flex-col items-center gap-1">
           <span className="font-display text-6xl leading-none tracking-wide drop-shadow-md landscape:text-5xl">
             {count}
           </span>
-          <span className="text-sm font-medium text-white/85">kort</span>
+          <span className={cn("text-sm font-medium", theme.inkMuted)}>kort</span>
         </span>
-        <span className="text-xs font-semibold uppercase tracking-widest text-white/70">
+        <span
+          className={cn(
+            "text-xs font-semibold uppercase tracking-widest",
+            theme.inkMuted,
+          )}
+        >
           {isEmpty ? "Tom" : "Trykk for å trekke"}
         </span>
       </span>
