@@ -104,13 +104,6 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
       "Treffer du koppen motstander peker på, vinn en ekstra kopp ned.",
   },
   {
-    id: "duell",
-    category: "chaos",
-    title: "Duell",
-    description:
-      "Cowboy-duell. Ta hver deres burrito og dra til gangen. Stå rygg mot rygg og gå fra hverandre. Når timer slår alarm, snu dere og kast på hverandre. Første mann som treffer motstander får fjerne en kopp.",
-  },
-  {
     id: "steal",
     category: "chaos",
     title: "Stjel",
@@ -119,7 +112,7 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
   },
   {
     id: "backwards-throw",
-    category: "chaos",
+    category: "debuff",
     title: "Baklengs kast",
     description: "Neste kast må kastes baklengs. Ryggen mot bordet.",
   },
