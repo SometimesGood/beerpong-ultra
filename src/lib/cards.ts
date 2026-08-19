@@ -72,6 +72,12 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Blokker neste mål av motstander.",
   },
   {
+    id: "colorShield",
+    category: "defense",
+    title: "Fargeblokkering",
+    description: "Blokker kopper av en bestemt farge denne runden.",
+  },
+  {
     id: "minusBall",
     category: "defense",
     title: "En ball mindre",
@@ -109,6 +115,12 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     title: "Stjel",
     englishTitle: "Steal",
     description: "Stjel motstanders ball i 1 runde.",
+  },{
+    id: "Colors",
+    category: "chaos",
+    title: "Fargekast",
+    englishTitle: "Colors",
+    description: "Bestem en farge. Treffer du den fjerner du alle kopper av den fargen.",
   },
   {
     id: "backwards-throw",
