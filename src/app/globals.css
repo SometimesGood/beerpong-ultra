@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --felt: #0b2418;
+  --felt-mid: #163d28;
+  --felt-light: #1f5a3a;
+  --ink: #f6edd8;
+}
+
+@theme inline {
+  --color-background: var(--felt);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-dm-sans);
+  --font-display: var(--font-oswald);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at center, var(--felt-mid) 0%, var(--felt) 62%, #07150e 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  touch-action: manipulation;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+.card-pattern-attack,
+.card-pattern-defense,
+.card-pattern-chaos,
+.card-pattern-debuff {
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      rgb(255 255 255 / 0.08) 0 10px,
+      transparent 10px 20px
+    );
+}
+
+.card-scene {
+  perspective: 1400px;
+}
+
+.card-flipper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-flipper.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 50px rgb(0 0 0 / 0.4);
+}
+
+.card-face-front {
+  transform: rotateY(180deg);
+}
