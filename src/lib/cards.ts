@@ -72,10 +72,10 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Blokker neste mål av motstander.",
   },
   {
-    id: "colorShield",
+    id: "DobbelKopp",
     category: "defense",
-    title: "Fargeblokkering",
-    description: "Blokker kopper av en bestemt farge denne runden.",
+    title: "Dobbel kopp",
+    description: "Legg en ekstra kopp i en av dine kopper. Denne må treffes to ganger for å fjerne koppen.",
   },
   {
     id: "minusBall",
