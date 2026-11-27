@@ -75,7 +75,7 @@ export const CardReveal = ({ card, onUsed, onReturn }: CardRevealProps) => {
           </div>
           <div className="card-face card-face-front flex flex-col overflow-hidden bg-[#f6edd8] text-[#1a140c]">
             <div className={cn("h-3 w-full", theme.stripe)} />
-            <div className="flex flex-1 flex-col items-center justify-center gap-4 px-6 py-8 text-center">
+            <div className="flex flex-1 flex-col items-center justify-center gap-4 overflow-y-auto px-6 py-8 text-center">
               <span
                 className={cn(
                   "rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.25em]",
@@ -90,11 +90,6 @@ export const CardReveal = ({ card, onUsed, onReturn }: CardRevealProps) => {
               >
                 {card.title}
               </h2>
-              {card.englishTitle ? (
-                <p className="text-sm uppercase tracking-[0.2em] text-[#7a6a52]">
-                  {card.englishTitle}
-                </p>
-              ) : null}
               <p className="max-w-sm text-lg leading-relaxed text-[#3d3426]">
                 {card.description}
               </p>

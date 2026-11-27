@@ -8,15 +8,14 @@ export const StartScreen = ({ onStart }: StartScreenProps) => {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center px-6 text-center">
       <p className="font-display text-sm uppercase tracking-[0.45em] text-amber-200/80">
-        3 mot 3
+        Norsk elbilforening
       </p>
       <h1 className="mt-3 font-display text-6xl leading-none tracking-wide text-amber-50 sm:text-7xl">
         Beer Pong
         <span className="block text-amber-300">Ultra</span>
       </h1>
       <p className="mt-5 max-w-sm text-lg text-amber-100/75">
-        Digital kortstokk til kapteinen. Trykk på en bunke, snu kortet, spill
-        videre.
+        Etter kastet stiller du et spørsmål. Riktig svar gir ett kort.
       </p>
       <button
         type="button"

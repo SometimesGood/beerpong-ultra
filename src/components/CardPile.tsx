@@ -9,6 +9,7 @@ type CardPileProps = {
   category: CardCategory;
   count: number;
   isDisabled: boolean;
+  isLocked: boolean;
   onDraw: (category: CardCategory) => void;
 };
 
@@ -16,6 +17,7 @@ export const CardPile = ({
   category,
   count,
   isDisabled,
+  isLocked,
   onDraw,
 }: CardPileProps) => {
   const theme = CATEGORY_THEME[category];
@@ -47,12 +49,15 @@ export const CardPile = ({
       aria-label={
         isEmpty
           ? `${label} er tom`
-          : `Trekk ${label}, ${count} kort igjen`
+          : isLocked
+            ? `${label} er låst til noen svarer riktig`
+            : `Trekk ${label}, ${count} kort igjen`
       }
       className={cn(
-        "group relative flex h-full min-h-40 w-full touch-manipulation flex-col items-center justify-center rounded-3xl p-3 text-left transition duration-200 landscape:min-h-0",
+        "group relative flex h-full min-h-28 w-full touch-manipulation flex-col items-center justify-center rounded-3xl p-3 text-left transition duration-200 landscape:min-h-0",
         "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200",
         cannotDraw && "cursor-not-allowed",
+        isLocked && "opacity-70",
         !cannotDraw && "hover:scale-[1.02] active:scale-[0.98]",
       )}
     >
@@ -91,7 +96,7 @@ export const CardPile = ({
           {label}
         </span>
         <span className="flex flex-col items-center gap-1">
-          <span className="font-display text-6xl leading-none tracking-wide drop-shadow-md landscape:text-5xl">
+          <span className="font-display text-5xl leading-none tracking-wide drop-shadow-md">
             {count}
           </span>
           <span className={cn("text-sm font-medium", theme.inkMuted)}>kort</span>
@@ -102,7 +107,7 @@ export const CardPile = ({
             theme.inkMuted,
           )}
         >
-          {isEmpty ? "Tom" : "Trykk for å trekke"}
+          {isEmpty ? "Tom" : isLocked ? "Låst" : "Trekk"}
         </span>
       </span>
     </button>

@@ -3,10 +3,13 @@
 import { useCallback, useSyncExternalStore } from "react";
 import type { CardCategory } from "@/lib/cards";
 import {
+  answerQuiz,
   createFreshGame,
+  declineDraw,
   drawFromPile,
   markRevealedAsUsed,
   returnRevealedToPile,
+  skipQuiz,
 } from "@/lib/deck";
 import {
   getDeckSnapshot,
@@ -47,6 +50,18 @@ export const useDeck = () => {
     writeDeckState(returnRevealedToPile(parseDeckState(getDeckSnapshot())));
   }, []);
 
+  const handleAnswerQuiz = useCallback((isCorrect: boolean) => {
+    writeDeckState(answerQuiz(parseDeckState(getDeckSnapshot()), isCorrect));
+  }, []);
+
+  const handleSkipQuiz = useCallback(() => {
+    writeDeckState(skipQuiz(parseDeckState(getDeckSnapshot())));
+  }, []);
+
+  const handleDeclineDraw = useCallback(() => {
+    writeDeckState(declineDraw(parseDeckState(getDeckSnapshot())));
+  }, []);
+
   return {
     state,
     isReady,
@@ -54,5 +69,8 @@ export const useDeck = () => {
     handleDraw,
     handleUseCard,
     handleReturnCard,
+    handleAnswerQuiz,
+    handleSkipQuiz,
+    handleDeclineDraw,
   };
 };

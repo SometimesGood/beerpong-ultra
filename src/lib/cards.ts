@@ -4,7 +4,6 @@ export type PowerUpCard = {
   id: string;
   category: CardCategory;
   title: string;
-  englishTitle?: string;
   description: string;
 };
 
@@ -27,163 +26,223 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "cannon",
     category: "attack",
     title: "Kanon",
-    englishTitle: "Cannon",
-    description: "Neste treff eliminerer 2 kopper.",
+    description: "Ditt neste treff fjerner to kopper.",
   },
   {
     id: "duo",
     category: "attack",
     title: "Duo",
-    description: "Begge på laget kaster samtidig, 1 ball hver.",
+    description:
+      "To fra laget ditt kaster samtidig, én ball hver. Begge kastene teller.",
   },
   {
     id: "bounce",
     category: "attack",
     title: "Sprett",
-    englishTitle: "Bounce",
-    description: "Lov med sprett på bordet. Kan ikke blokkeres.",
+    description:
+      "Du får sprette ballen én gang i bordet. Motstanderen kan ikke slå den bort.",
   },
   {
     id: "one-extra",
     category: "attack",
     title: "Ekstra kast",
-    englishTitle: "One extra!",
-    description: "Kast en ekstra ball.",
+    description: "Du får kaste én ball til.",
   },
   {
     id: "body-shot",
     category: "attack",
     title: "Kroppstreff",
-    englishTitle: "Body shot",
-    description: "Treff på kopp = eliminer kopp.",
+    description: "Det holder å treffe koppen. Ballen må ikke gå oppi.",
   },
   {
     id: "penalty",
     category: "attack",
     title: "Straffe",
-    englishTitle: "Penalty",
     description:
-      "To kopper danner et mål. Du ruller ballen mellom. Skårer du, får du fjerne en kopp.",
+      "Bruk to av motstanderens kopper som stolper. Rull ballen mellom dem. Går den gjennom, fjerner du én kopp hos dem.",
+  },
+  {
+    id: "neighbor",
+    category: "attack",
+    title: "Nabo",
+    description:
+      "Når du treffer, fjerner du den koppen og én kopp som står inntil.",
+  },
+  {
+    id: "row",
+    category: "attack",
+    title: "Rekke",
+    description:
+      "Når du treffer, fjerner du hele rekken den koppen står i. Rekken går på tvers av bordet.",
   },
   {
     id: "shield",
     category: "defense",
     title: "Skjold",
-    description: "Blokker neste mål av motstander.",
+    description:
+      "Motstanderens neste treff teller ikke. Koppen blir stående, og ballen er brukt.",
   },
   {
-    id: "DobbelKopp",
+    id: "double-cup",
     category: "defense",
     title: "Dobbel kopp",
-    description: "Legg en ekstra kopp i en av dine kopper. Denne må treffes to ganger for å fjerne koppen.",
+    description:
+      "Sett en ekstra kopp oppå en av dine. Første treff fjerner bare den øverste. Den under står til neste treff.",
   },
   {
-    id: "minusBall",
+    id: "one-ball-less",
     category: "defense",
-    title: "En ball mindre",
-    description: "Motstander må kaste med en ball mindre.",
+    title: "Ett kast mindre",
+    description: "Motstanderlaget får ett kast mindre denne runden.",
   },
   {
-    id: "BurritoDefense",
+    id: "lid",
     category: "defense",
-    title: "Burrito!!!",
-    description: "Putt to burrito i en av dine kopper. Motstander må treffe burrito for å fjerne burrito.",
+    title: "Lokket",
+    description:
+      "Legg et lokk eller en serviett over én av dine kopper. Første treff tar bare av lokket. Koppen står til neste treff.",
   },
   {
-    id: "VAR",
+    id: "var",
     category: "defense",
     title: "VAR",
-    description: "Neste kast hvor motstander treffer må gjennomgåes av VAR. Den blir annulert og motstander må kaste på nytt.",
+    description:
+      "Motstanderens neste ball i en kopp teller ikke. De får kaste den ballen på nytt.",
   },
   {
     id: "one-up",
     category: "defense",
     title: "Ekstra kopp",
-    englishTitle: "One up!",
-    description: "Få en ekstra kopp.",
+    description: "Sett tilbake én kopp du allerede har mistet.",
+  },
+  {
+    id: "goalkeeper",
+    category: "defense",
+    title: "Målvakt",
+    description:
+      "Du får bruke hånden én gang og slå bort ballen før den går i koppen.",
+  },
+  {
+    id: "relocate",
+    category: "defense",
+    title: "Flytt",
+    description:
+      "Før motstanderen kaster, flytt én av dine kopper. Den må fortsatt stå inntil en annen kopp.",
   },
   {
     id: "jackpot",
     category: "chaos",
     title: "Jackpot",
     description:
-      "Treffer du koppen motstander peker på, vinn en ekstra kopp ned.",
+      "Be motstanderen peke på én kopp. Treffer du den, fjerner du den og én kopp til.",
   },
   {
     id: "steal",
     category: "chaos",
     title: "Stjel",
-    englishTitle: "Steal",
-    description: "Stjel motstanders ball i 1 runde.",
-  },{
-    id: "Colors",
-    category: "chaos",
-    title: "Fargekast",
-    englishTitle: "Colors",
-    description: "Bestem en farge. Treffer du den fjerner du alle kopper av den fargen.",
+    description: "Ta én ball fra motstanderen denne runden, og kast den selv.",
   },
   {
-    id: "backwards-throw",
-    category: "debuff",
-    title: "Baklengs kast",
-    description: "Neste kast må kastes baklengs. Ryggen mot bordet.",
+    id: "colors",
+    category: "chaos",
+    title: "Fargekast",
+    description:
+      "Si en farge før du kaster. Treffer du en kopp i den fargen, fjerner du alle kopper med samme farge.",
   },
-
   {
     id: "challenge-leader",
     category: "chaos",
     title: "Utfordre",
-    englishTitle: "Challenge the leader",
-    description: "1v1-duell mot en bestemt motstander. Første mann til en kopp nede.",
+    description:
+      "Velg én spiller på det andre laget. Dere kaster annenhver ball. Den som treffer først, fjerner koppen.",
   },
   {
     id: "formation",
     category: "chaos",
     title: "Formasjon",
-    englishTitle: "Formation",
-    description: "Endre koppformasjon på egne kopper. Kopper må røre hverandre.",
+    description:
+      "Stokk om på dine egne kopper. De må fortsatt stå samlet, så hver kopp rører en annen.",
   },
   {
     id: "wager",
     category: "chaos",
     title: "Veddemål",
-    englishTitle: "Wager",
-    description: "Velg to tall mellom 1 og 6. Be motstander kaste to terninger. Om tallene ikke er de du sa så mister motstander 1 kopp. Treffer personen riktig mister du 1 kopp.",
+    description:
+      "Motstanderen skjuler 1–5 fingre bak ryggen. Du gjetter. Riktig: du fjerner én av deres kopper. Feil: de fjerner én av dine.",
+  },
+  {
+    id: "blind-move",
+    category: "chaos",
+    title: "Blindflytt",
+    description:
+      "Motstanderlaget lukker øynene. Du flytter én av koppene deres. Så kaster du.",
+  },
+  {
+    id: "puppet",
+    category: "chaos",
+    title: "Dukkefører",
+    description:
+      "To på motstanderlaget kaster neste ball sammen. Den ene holder ballen, den andre styrer armen.",
+  },
+  {
+    id: "backwards-throw",
+    category: "debuff",
+    title: "Baklengs",
+    description: "Motstanderen snur ryggen til bordet og kaster neste ball derfra.",
   },
   {
     id: "color-only",
     category: "debuff",
     title: "Kun farge",
-    englishTitle: "Color only",
     description:
-      "Motstander må treffe en bestemt farge på kopp neste runde.",
+      "Velg en farge. Denne runden teller bare treff i kopper med den fargen.",
   },
   {
     id: "wrong-hand",
     category: "debuff",
-    title: "Bytt hånd",
-    description: "Motstander må kaste med feil hånd denne runden.",
+    title: "Feil hånd",
+    description: "Motstanderen må kaste med den hånden de ikke pleier å bruke.",
   },
   {
     id: "sit",
     category: "debuff",
     title: "Sitt",
-    englishTitle: "Sit",
-    description: "Motstander må sitte og kaste neste runde.",
+    description:
+      "Motstanderen må sitte på en stol eller på gulvet når de kaster denne runden.",
   },
   {
     id: "bounce-debuff",
     category: "debuff",
-    title: "5-sprett",
-    englishTitle: "5-bounce",
-    description: "Motstander må kaste ballen med 5 sprett for at den skal score.",
+    title: "Fem sprett",
+    description:
+      "Kastet teller bare hvis ballen spretter fem ganger i bordet før den treffer.",
   },
   {
-    id: "distanceshooting",
+    id: "distance-shooting",
     category: "debuff",
     title: "Langkast",
-    englishTitle: "Distance shooting",
-    description: "Motstander må kaste ballen fra 2 meter lengre bort og fra siden.",
+    description:
+      "Motstanderen tar to lange steg ut til siden og kaster derfra denne runden.",
+  },
+  {
+    id: "eyes-closed",
+    category: "debuff",
+    title: "Lukk øynene",
+    description: "Motstanderen kaster neste ball med begge øynene lukket.",
+  },
+  {
+    id: "christmas-song",
+    category: "debuff",
+    title: "Julesang",
+    description:
+      "Motstanderen må synge minst én linje av en julesang mens ballen er i lufta. Uten sang teller ikke treffet.",
+  },
+  {
+    id: "brand-shout",
+    category: "debuff",
+    title: "Elbilmerke",
+    description:
+      "Motstanderen må rope et elbilmerke før ballen slippes. Ellers teller ikke kastet.",
   },
 ];
 

@@ -22,7 +22,7 @@ export const DrawnHistory = ({ drawnIds }: DrawnHistoryProps) => {
       <h2 className="mb-2 px-1 font-display text-sm uppercase tracking-[0.25em] text-amber-100/70">
         Trukne kort ({drawnIds.length})
       </h2>
-      <ul className="flex max-h-28 gap-2 overflow-x-auto pb-1">
+      <ul className="flex max-h-20 gap-2 overflow-x-auto pb-1">
         {drawnIds.map((id, index) => {
           const card = getCardById(id);
 
