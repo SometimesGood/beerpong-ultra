@@ -1,4 +1,12 @@
-export type QuizTopic = "sport" | "kultur" | "geografi" | "flagg" | "julebord";
+export type QuizTopic =
+  | "sport"
+  | "kultur"
+  | "natur"
+  | "historie"
+  | "geografi"
+  | "flagg"
+  | "hverdag"
+  | "julebord";
 
 export type QuizQuestion = {
   id: string;
@@ -12,19 +20,15 @@ export type QuizQuestion = {
 export const QUIZ_TOPIC_LABELS: Record<QuizTopic, string> = {
   sport: "Sport",
   kultur: "Kultur",
+  natur: "Natur og vitenskap",
+  historie: "Historie",
   geografi: "Geografi",
   flagg: "Flagg",
+  hverdag: "Hverdag",
   julebord: "Julebord",
 };
 
 export const QUIZ_QUESTIONS: QuizQuestion[] = [
-  {
-    id: "ol-gold-country",
-    topic: "sport",
-    question: "Hvilket land tok flest gull i vinter-OL 2026?",
-    answer: "Norge",
-    hostNote: "18 gull. 41 medaljer totalt.",
-  },
   {
     id: "ol-gold-count",
     topic: "sport",
@@ -40,25 +44,10 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     hostNote: "Seks av seks mulige i langrenn.",
   },
   {
-    id: "klaebo-record",
-    topic: "sport",
-    question:
-      "Før Klæbo delte tre nordmenn rekorden på åtte OL-gull. Nevn én av dem.",
-    answer: "Marit Bjørgen, Bjørn Dæhlie eller Ole Einar Bjørndalen",
-    hostNote: "Godta én av de tre. Klæbo har nå 11 OL-gull.",
-  },
-  {
     id: "ski-vm-city",
     topic: "sport",
     question: "I hvilken by var ski-VM i 2025?",
     answer: "Trondheim",
-  },
-  {
-    id: "ski-jump-scandal",
-    topic: "sport",
-    question: "Hvilken gren havnet i dresskandale under ski-VM i Trondheim?",
-    answer: "Skihopp",
-    hostNote: "Godta hopp.",
   },
   {
     id: "handball-worlds",
@@ -68,58 +57,11 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     hostNote: "De slo Tyskland i finalen.",
   },
   {
-    id: "tour-stage",
-    topic: "sport",
-    question: "Hvem tok en norsk etappeseier i Tour de France i 2025?",
-    answer: "Jonas Abrahamsen",
-    hostNote: "Godta Abrahamsen.",
-  },
-  {
     id: "wc-england",
     topic: "sport",
     question: "Hvem slo Norge ut av fotball-VM i 2026?",
     answer: "England",
     hostNote: "Kvartfinale i Miami. 2–1 etter ekstraomganger.",
-  },
-  {
-    id: "wc-schjelderup",
-    topic: "sport",
-    question: "Hvem scoret Norges mål mot England i den kvartfinalen?",
-    answer: "Andreas Schjelderup",
-    hostNote: "Godta Schjelderup.",
-  },
-  {
-    id: "wc-brazil",
-    topic: "sport",
-    question: "Norge slo Brasil i åttedelsfinalen i VM 2026. Sant eller usant?",
-    answer: "Sant",
-    hostNote: "2–1.",
-  },
-  {
-    id: "wc-haaland",
-    topic: "sport",
-    question: "Hvem scoret flest av Norges mål i VM 2026?",
-    answer: "Erling Braut Haaland",
-    hostNote: "7 av 13 norske mål. Godta Haaland.",
-  },
-  {
-    id: "wc-coach",
-    topic: "sport",
-    question: "Hvem var landslagssjef for herrelandslaget i fotball i VM 2026?",
-    answer: "Ståle Solbakken",
-  },
-  {
-    id: "wc-last-time",
-    topic: "sport",
-    question: "Når var Norge sist i et fotball-VM før 2026?",
-    answer: "1998",
-  },
-  {
-    id: "qualifying-haaland",
-    topic: "sport",
-    question: "Hvem scoret 16 mål for Norge i VM-kvaliken i 2025?",
-    answer: "Erling Braut Haaland",
-    hostNote: "Godta Haaland.",
   },
   {
     id: "oscar-norway",
@@ -128,6 +70,142 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
       "Hvilken norsk film vant Oscar for beste internasjonale film i 2026?",
     answer: "Affeksjonsverdi",
     hostNote: "Godta Sentimental Value. Første gang Norge vant den prisen.",
+  },
+  {
+    id: "ibsen",
+    topic: "kultur",
+    question: "Hvem skrev «Peer Gynt»?",
+    answer: "Henrik Ibsen",
+    hostNote: "Godta Ibsen.",
+  },
+  {
+    id: "munch",
+    topic: "kultur",
+    question: "Hvem malte «Skrik»?",
+    answer: "Edvard Munch",
+    hostNote: "Godta Munch.",
+  },
+  {
+    id: "mona-lisa",
+    topic: "kultur",
+    question: "Hvem malte Mona Lisa?",
+    answer: "Leonardo da Vinci",
+    hostNote: "Godta da Vinci.",
+  },
+  {
+    id: "guitar",
+    topic: "kultur",
+    question: "Hvor mange strenger har en vanlig gitar?",
+    answer: "6",
+  },
+  {
+    id: "piano",
+    topic: "kultur",
+    question: "Hvilket instrument har 88 tangenter?",
+    answer: "Piano",
+    hostNote: "Godta flygel.",
+  },
+  {
+    id: "spider",
+    topic: "natur",
+    question: "Hvor mange bein har en edderkopp?",
+    answer: "8",
+  },
+  {
+    id: "gold",
+    topic: "natur",
+    question: "Hva er det kjemiske symbolet for gull?",
+    answer: "Au",
+  },
+  {
+    id: "mercury",
+    topic: "natur",
+    question: "Hvilken planet er nærmest sola?",
+    answer: "Merkur",
+  },
+  {
+    id: "jupiter",
+    topic: "natur",
+    question: "Hvilken planet er størst i solsystemet?",
+    answer: "Jupiter",
+  },
+  {
+    id: "blue-whale",
+    topic: "natur",
+    question: "Hva er det største dyret som lever på jorda?",
+    answer: "Blåhval",
+  },
+  {
+    id: "octopus",
+    topic: "natur",
+    question: "Hvor mange hjerter har en blekksprut?",
+    answer: "3",
+    hostNote: "Gjelder åttearmet blekksprut.",
+  },
+  {
+    id: "boiling",
+    topic: "natur",
+    question: "Ved hvor mange grader koker vann ved havnivå?",
+    answer: "100 grader",
+    hostNote: "Celsius.",
+  },
+  {
+    id: "teeth",
+    topic: "natur",
+    question: "Hvor mange tenner har et voksent menneske, med visdomstenner?",
+    answer: "32",
+  },
+  {
+    id: "skin",
+    topic: "natur",
+    question: "Hva er kroppens største organ?",
+    answer: "Huden",
+  },
+  {
+    id: "photosynthesis",
+    topic: "natur",
+    question:
+      "Hvilken gass tar plantene opp fra lufta når de lager sukker av sollys?",
+    answer: "Karbondioksid",
+    hostNote: "Godta CO2.",
+  },
+  {
+    id: "constitution",
+    topic: "historie",
+    question: "Hvilket år fikk Norge grunnloven sin?",
+    answer: "1814",
+  },
+  {
+    id: "union-1905",
+    topic: "historie",
+    question: "Hvilket år ble unionen med Sverige oppløst?",
+    answer: "1905",
+  },
+  {
+    id: "moon-year",
+    topic: "historie",
+    question: "Hvilket år gikk de første menneskene på månen?",
+    answer: "1969",
+  },
+  {
+    id: "moon-first",
+    topic: "historie",
+    question: "Hvem var det første mennesket på månen?",
+    answer: "Neil Armstrong",
+    hostNote: "Godta Armstrong.",
+  },
+  {
+    id: "berlin-wall",
+    topic: "historie",
+    question: "Hvilket år falt Berlinmuren?",
+    answer: "1989",
+  },
+  {
+    id: "gro",
+    topic: "historie",
+    question: "Hvem var Norges første kvinnelige statsminister?",
+    answer: "Gro Harlem Brundtland",
+    hostNote: "Godta Gro.",
   },
   {
     id: "capital-australia",
@@ -301,6 +379,30 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     emoji: "🇨🇾",
     answer: "Kypros",
     hostNote: "Kartet over øya står på flagget.",
+  },
+  {
+    id: "pizza",
+    topic: "hverdag",
+    question: "Hvilket land kommer pizza fra?",
+    answer: "Italia",
+  },
+  {
+    id: "guacamole",
+    topic: "hverdag",
+    question: "Hva er hovedingrediensen i guacamole?",
+    answer: "Avokado",
+  },
+  {
+    id: "minutes",
+    topic: "hverdag",
+    question: "Hvor mange minutter er det i et døgn?",
+    answer: "1440",
+  },
+  {
+    id: "kwh",
+    topic: "hverdag",
+    question: "Hva står forkortelsen kWh for?",
+    answer: "Kilowattime",
   },
   {
     id: "ten-cups",
