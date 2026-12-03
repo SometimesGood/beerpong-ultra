@@ -219,14 +219,16 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {
     id: "oscar-norway",
     topic: "kultur",
-    question: "Hvilken norske film vant Oscar for beste internasjonale film i 2026?",
+    question:
+      "Hvilken norsk film vant Oscar for beste internasjonale film i 2026?",
     answer: "Affeksjonsverdi",
     hostNote: "Godta Sentimental Value. Første gang Norge vant den prisen.",
   },
   {
     id: "oscar-song",
     topic: "kultur",
-    question: "Hva het Oscar-vinneren for beste sang i 2026, fra KPop Demon Hunters?",
+    question:
+      "Hva het Oscar-vinneren for beste sang i 2026, fra KPop Demon Hunters?",
     answer: "Golden",
   },
   {
@@ -234,20 +236,21 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     topic: "kultur",
     question: "Hvilken film fikk flest Oscar-nominasjoner i 2026?",
     answer: "Sinners",
-    hostNote: "14 nominasjoner. Den vant fire priser.",
+    hostNote: "16 nominasjoner, ny rekord. Den vant fire priser.",
   },
   {
     id: "grammy-album",
     topic: "kultur",
     question: "Hvem vant Grammy for årets album i 2026?",
     answer: "Bad Bunny",
-    hostNote: "Albumet heter Debí Tirar Más Fotos. Første spanskspråklige vinner.",
+    hostNote:
+      "Albumet heter Debí Tirar Más Fotos. Første spanskspråklige vinner.",
   },
   {
     id: "grammy-language",
     topic: "kultur",
     question:
-      "Bad Bunny ble den første som vant Grammy for årets album på hvilket språk?",
+      "Bad Bunny vant Grammy for årets album i 2026. På hvilket språk synger han?",
     answer: "Spansk",
   },
   {
@@ -255,18 +258,18 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     topic: "kultur",
     question: "Hvem vant Grammy for årets låt i 2026?",
     answer: "Billie Eilish",
-    hostNote: "Låta het «Wildflower».",
+    hostNote: "Låta het «Wildflower». Godta også broren Finneas.",
   },
   {
     id: "ordinary",
     topic: "kultur",
-    question: "Hvilken Alex Warren-låt lå 13 uker på topp i Norge i 2025?",
+    question: "Hvilken Alex Warren-låt lå lenge på topp i Norge i 2025?",
     answer: "Ordinary",
   },
   {
     id: "p3-prize",
     topic: "kultur",
-    question: "Hvem fikk P3-prisen i 2025?",
+    question: "Hvem fikk P3-prisen på NRKs P3 Gull i 2025?",
     answer: "Sigrid",
   },
   {
@@ -275,7 +278,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     question:
       "Hvem ble i 2025 den første i verdensrommet med bare norsk statsborgerskap?",
     answer: "Jannicke Mikkelsen",
-    hostNote: "SpaceX-fartøyet Fram2, natt til 1. april.",
+    hostNote: "SpaceX-ferden Fram2, natt til 1. april norsk tid.",
   },
   {
     id: "model-y",
@@ -286,7 +289,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {
     id: "ev-share",
     topic: "norge",
-    question: "Omtrent hvor mange av 100 nye personbiler i Norge i 2025 var elbiler?",
+    question:
+      "Omtrent hvor mange av 100 nye personbiler i Norge i 2025 var elbiler?",
     answer: "96",
     hostNote: "Fasit er 95,9 prosent. Godta 90 til 99.",
   },
@@ -307,6 +311,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     topic: "julebord",
     question: "Hva heter reinsdyret med rød nese?",
     answer: "Rudolf",
+    hostNote: "Godta Rudolph.",
   },
 ];
 
