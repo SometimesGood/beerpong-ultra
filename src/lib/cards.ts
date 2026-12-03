@@ -18,7 +18,7 @@ export const CATEGORY_LABELS: Record<CardCategory, string> = {
   attack: "Angrep",
   defense: "Forsvar",
   chaos: "Kaos",
-  debuff: "Debuff",
+  debuff: "Ulempe",
 };
 
 export const POWER_UP_CARDS: PowerUpCard[] = [
@@ -29,16 +29,24 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Neste treff fjerner to kopper.",
   },
   {
-    id: "duo",
+    id: "endless",
     category: "attack",
-    title: "Duo",
-    description: "To på laget ditt kaster samtidig. Begge ballene teller.",
+    title: "Uendelig",
+    description: "Kast så mange baller du vil, helt til du treffer.",
+  },
+  {
+    id: "timed",
+    category: "attack",
+    title: "Tidkast",
+    description:
+      "Du har 10 sekunder. Kast så mange baller du klarer. Alle treff teller.",
   },
   {
     id: "bounce",
     category: "attack",
     title: "Sprett",
-    description: "Sprett ballen i bordet. Ingen får slå den bort.",
+    description:
+      "Denne runden får du sprette ballen i bordet. Ingen får slå den bort.",
   },
   {
     id: "one-extra",
@@ -51,7 +59,7 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     category: "attack",
     title: "Kroppstreff",
     description:
-      "Neste kast: Det holder å treffe en kopp. Ballen trenger ikke gå oppi.",
+      "Denne runden holder det å treffe en kopp. Ballen trenger ikke gå oppi.",
   },
   {
     id: "penalty",
@@ -64,14 +72,7 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "neighbor",
     category: "attack",
     title: "Nabo",
-    description: "Treffer du, fjerner du også én kopp ved siden av.",
-  },
-  {
-    id: "row",
-    category: "attack",
-    title: "Rekke",
-    description:
-      "Treffer du, fjerner du hele rekken koppen står i, på tvers av bordet.",
+    description: "Denne runden fjerner du også én kopp ved siden av.",
   },
   {
     id: "shield",
@@ -90,14 +91,7 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "one-ball-less",
     category: "defense",
     title: "Ett kast mindre",
-    description: "Motstanderen får én ball mindre neste gang de kaster.",
-  },
-  {
-    id: "lid",
-    category: "defense",
-    title: "Lokket",
-    description:
-      "Legg et lokk eller en serviett over en av koppene dine. Første treff tar bare lokket.",
+    description: "Motstanderen får én ball mindre neste runde.",
   },
   {
     id: "var",
@@ -113,132 +107,76 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     description: "Sett tilbake én kopp du har mistet.",
   },
   {
-    id: "goalkeeper",
-    category: "defense",
-    title: "Målvakt",
-    description: "Du får slå bort én ball med hånden.",
-  },
-  {
     id: "relocate",
     category: "defense",
     title: "Flytt",
-    description: "Flytt én av koppene dine. Den må stå inntil en annen kopp.",
+    description: "Flytt om på alle koppene dine. De må stå inntil hverandre.",
   },
   {
     id: "jackpot",
     category: "chaos",
     title: "Jackpot",
     description:
-      "Motstanderen peker på en kopp. Treffer du den, fjerner du den og én til.",
+      "Motstanderen peker på en kopp. Treffer du den, fjerner du den og to til.",
   },
   {
     id: "steal",
     category: "chaos",
     title: "Stjel",
-    description:
-      "Ta én ball fra motstanderen neste gang de kaster. Du kaster den selv.",
-  },
-  {
-    id: "colors",
-    category: "chaos",
-    title: "Fargekast",
-    description:
-      "Si en farge og kast. Treffer du den fargen, fjerner du alle koppene i den fargen.",
-  },
-  {
-    id: "challenge-leader",
-    category: "chaos",
-    title: "Utfordre",
-    description:
-      "Velg én på det andre laget. Dere kaster annenhver ball til én treffer. Det treffet teller.",
-  },
-  {
-    id: "formation",
-    category: "chaos",
-    title: "Formasjon",
-    description: "Flytt om på koppene dine. Alle må stå inntil en annen kopp.",
+    description: "Ta én ball fra motstanderen neste runde. Du kaster den selv.",
   },
   {
     id: "wager",
     category: "chaos",
     title: "Veddemål",
     description:
-      "Motstanderen holder 1–5 fingre bak ryggen. Gjett antallet. Riktig: fjern én kopp hos dem. Feil: de fjerner én hos deg.",
-  },
-  {
-    id: "blind-move",
-    category: "chaos",
-    title: "Blindflytt",
-    description:
-      "Motstanderen lukker øynene. Flytt én av koppene deres. Så kaster du.",
-  },
-  {
-    id: "puppet",
-    category: "chaos",
-    title: "Dukkefører",
-    description:
-      "To på motstanderlaget kaster neste ball sammen. Én holder ballen, én styrer armen.",
+      "Motstanderen holder 1–5 fingre bak ryggen. Gjett antallet. Riktig: fjern tre kopper hos dem. Feil: du mister én kopp.",
   },
   {
     id: "backwards-throw",
     category: "debuff",
     title: "Baklengs",
-    description: "Motstanderen kaster neste ball med ryggen mot bordet.",
-  },
-  {
-    id: "color-only",
-    category: "debuff",
-    title: "Kun farge",
-    description:
-      "Velg en farge. Neste gang motstanderen kaster, teller bare treff i den fargen.",
+    description: "Motstanderen kaster med ryggen mot bordet hele neste runde.",
   },
   {
     id: "wrong-hand",
     category: "debuff",
     title: "Feil hånd",
-    description:
-      "Motstanderen kaster med den andre hånden neste gang de kaster.",
+    description: "Motstanderen kaster med den andre hånden hele neste runde.",
   },
   {
     id: "sit",
     category: "debuff",
     title: "Sitt",
     description:
-      "Motstanderen må sitte neste gang de kaster. På stol eller gulv.",
+      "Motstanderen må sitte når de kaster hele neste runde. På stol eller gulv.",
   },
   {
     id: "bounce-debuff",
     category: "debuff",
     title: "Fem sprett",
     description:
-      "Motstanderens neste ball må sprette fem ganger i bordet for å telle.",
+      "Hele neste runde må motstanderens baller sprette fem ganger i bordet for å telle.",
   },
   {
     id: "distance-shooting",
     category: "debuff",
     title: "Langkast",
     description:
-      "Motstanderen tar to store steg til siden og kaster derfra neste gang.",
+      "Motstanderen tar to store steg bakover fra bordet og kaster derfra hele neste runde.",
   },
   {
     id: "eyes-closed",
     category: "debuff",
     title: "Lukk øynene",
-    description: "Motstanderen kaster neste ball med lukkede øyne.",
+    description: "Motstanderen kaster med lukkede øyne hele neste runde.",
   },
   {
     id: "christmas-song",
     category: "debuff",
     title: "Julesang",
     description:
-      "Motstanderen må synge en julesang mens de kaster neste gang. Ingen sang, ingen treff.",
-  },
-  {
-    id: "brand-shout",
-    category: "debuff",
-    title: "Elbilmerke",
-    description:
-      "Motstanderen må rope et elbilmerke før hvert kast neste gang. Ingen rop, ingen treff.",
+      "Motstanderen må synge en julesang mens de kaster hele neste runde. Ingen sang, ingen treff.",
   },
 ];
 

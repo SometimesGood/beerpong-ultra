@@ -1,6 +1,6 @@
 import { createIdleState, isDeckState, type DeckState } from "@/lib/deck";
 
-const STORAGE_KEY = "beerpong-ultra-deck-v3";
+const STORAGE_KEY = "beerpong-ultra-deck-v4";
 const idleSnapshot = JSON.stringify(createIdleState());
 
 const listeners = new Set<() => void>();

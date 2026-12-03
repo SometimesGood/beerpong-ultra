@@ -6,7 +6,7 @@ Digital kortstokk til 3 mot 3 beer pong. iPhone på bordet, speil skjermen til T
 
 1. Åpne siden på iPhone.
 2. Trykk **Start runden**.
-3. Kapteinen trykker på en bunke (Angrep, Forsvar, Kaos eller Debuff).
+3. Kapteinen trykker på en bunke (Angrep, Forsvar, Kaos eller Ulempe).
 4. Kortet snur seg. **Brukt** legger det i historikken. **Tilbake i bunken** hvis noen trakk feil.
 5. **Ny runde** blander alle bunker på nytt.
 
