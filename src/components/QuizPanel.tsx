@@ -53,7 +53,10 @@ export const QuizPanel = ({
       <div className="flex min-h-0 flex-1 flex-col justify-center overflow-y-auto px-5 py-6">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-300">
           {QUIZ_TOPIC_LABELS[question.topic]}
-          <span className="text-amber-100/50"> · spørsmål {askedCount + 1}</span>
+          <span className="text-amber-100/50">
+            {" "}
+            · spørsmål {askedCount + 1}
+          </span>
         </p>
         <h2
           id="quiz-question"
@@ -62,9 +65,20 @@ export const QuizPanel = ({
           {question.question}
         </h2>
 
+        {question.emoji ? (
+          <p
+            aria-hidden="true"
+            className="mt-6 text-center text-[9rem] leading-none sm:text-[12rem]"
+          >
+            {question.emoji}
+          </p>
+        ) : null}
+
         {isAnswerVisible ? (
           <div className="mt-6 rounded-3xl bg-amber-300 px-5 py-4 text-amber-950">
-            <p className="text-xs font-bold uppercase tracking-[0.25em]">Fasit</p>
+            <p className="text-xs font-bold uppercase tracking-[0.25em]">
+              Fasit
+            </p>
             <p className="mt-1 font-display text-3xl leading-tight tracking-wide">
               {question.answer}
             </p>
