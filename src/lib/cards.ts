@@ -91,7 +91,7 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "one-ball-less",
     category: "defense",
     title: "Ett kast mindre",
-    description: "Motstanderen får én ball mindre neste runde.",
+    description: "Denne runden får motstanderen én ball mindre.",
   },
   {
     id: "var",
@@ -123,7 +123,8 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "steal",
     category: "chaos",
     title: "Stjel",
-    description: "Ta én ball fra motstanderen neste runde. Du kaster den selv.",
+    description:
+      "Denne runden tar du én ball fra motstanderen og kaster den selv.",
   },
   {
     id: "wager",
@@ -136,47 +137,47 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "backwards-throw",
     category: "debuff",
     title: "Baklengs",
-    description: "Motstanderen kaster med ryggen mot bordet hele neste runde.",
+    description: "Denne runden kaster motstanderen med ryggen mot bordet.",
   },
   {
     id: "wrong-hand",
     category: "debuff",
     title: "Feil hånd",
-    description: "Motstanderen kaster med den andre hånden hele neste runde.",
+    description: "Denne runden kaster motstanderen med den andre hånden.",
   },
   {
     id: "sit",
     category: "debuff",
     title: "Sitt",
     description:
-      "Motstanderen må sitte når de kaster hele neste runde. På stol eller gulv.",
+      "Denne runden må motstanderen sitte når de kaster. På stol eller gulv.",
   },
   {
     id: "bounce-debuff",
     category: "debuff",
     title: "Fem sprett",
     description:
-      "Hele neste runde må motstanderens baller sprette fem ganger i bordet for å telle.",
+      "Denne runden må motstanderens baller sprette fem ganger i bordet for å telle.",
   },
   {
     id: "distance-shooting",
     category: "debuff",
     title: "Langkast",
     description:
-      "Motstanderen tar to store steg bakover fra bordet og kaster derfra hele neste runde.",
+      "Denne runden tar motstanderen to store steg bakover fra bordet og kaster derfra.",
   },
   {
     id: "eyes-closed",
     category: "debuff",
     title: "Lukk øynene",
-    description: "Motstanderen kaster med lukkede øyne hele neste runde.",
+    description: "Denne runden kaster motstanderen med lukkede øyne.",
   },
   {
     id: "christmas-song",
     category: "debuff",
     title: "Julesang",
     description:
-      "Motstanderen må synge en julesang mens de kaster hele neste runde. Ingen sang, ingen treff.",
+      "Denne runden må motstanderen synge en julesang mens de kaster. Ingen sang, ingen treff.",
   },
 ];
 
