@@ -42,7 +42,8 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     topic: "sport",
     question: "Hvem tok nest flest gull i vinter-OL 2026?",
     answer: "USA",
-    hostNote: "12 gull. Italia ble nummer tre.",
+    hostNote:
+      "12 gull. Nederland ble nummer tre. Italia hadde like mange gull, men færre sølv.",
   },
   {
     id: "klaebo-golds",
@@ -55,9 +56,9 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "klaebo-record",
     topic: "sport",
     question:
-      "Hvem gikk Klæbo forbi som tidenes mestvinnende vinterolympier?",
-    answer: "Marit Bjørgen",
-    hostNote: "Han kom opp i 11 OL-gull.",
+      "Før Klæbo delte tre nordmenn rekorden på åtte OL-gull. Nevn én av dem.",
+    answer: "Marit Bjørgen, Bjørn Dæhlie eller Ole Einar Bjørndalen",
+    hostNote: "Godta én av de tre. Klæbo har nå 11 OL-gull.",
   },
   {
     id: "ski-vm-city",
@@ -91,7 +92,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     topic: "sport",
     question: "Hvem vant fotball-VM i 2026?",
     answer: "Spania",
-    hostNote: "De slo Argentina 1–0 i finalen.",
+    hostNote: "De slo Argentina 1–0 etter ekstraomganger.",
   },
   {
     id: "wc-runner-up",
