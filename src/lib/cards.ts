@@ -26,33 +26,32 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "cannon",
     category: "attack",
     title: "Kanon",
-    description: "Ditt neste treff fjerner to kopper.",
+    description: "Neste treff fjerner to kopper.",
   },
   {
     id: "duo",
     category: "attack",
     title: "Duo",
-    description:
-      "To fra laget ditt kaster samtidig, én ball hver. Begge kastene teller.",
+    description: "To på laget ditt kaster samtidig. Begge ballene teller.",
   },
   {
     id: "bounce",
     category: "attack",
     title: "Sprett",
-    description:
-      "Du får sprette ballen én gang i bordet. Motstanderen kan ikke slå den bort.",
+    description: "Sprett ballen i bordet. Ingen får slå den bort.",
   },
   {
     id: "one-extra",
     category: "attack",
     title: "Ekstra kast",
-    description: "Du får kaste én ball til.",
+    description: "Kast én ball til.",
   },
   {
     id: "body-shot",
     category: "attack",
     title: "Kroppstreff",
-    description: "Det holder å treffe koppen. Ballen må ikke gå oppi.",
+    description:
+      "Neste kast: Det holder å treffe en kopp. Ballen trenger ikke gå oppi.",
   },
   {
     id: "penalty",
@@ -65,184 +64,181 @@ export const POWER_UP_CARDS: PowerUpCard[] = [
     id: "neighbor",
     category: "attack",
     title: "Nabo",
-    description:
-      "Når du treffer, fjerner du den koppen og én kopp som står inntil.",
+    description: "Treffer du, fjerner du også én kopp ved siden av.",
   },
   {
     id: "row",
     category: "attack",
     title: "Rekke",
     description:
-      "Når du treffer, fjerner du hele rekken den koppen står i. Rekken går på tvers av bordet.",
+      "Treffer du, fjerner du hele rekken koppen står i, på tvers av bordet.",
   },
   {
     id: "shield",
     category: "defense",
     title: "Skjold",
-    description:
-      "Motstanderens neste treff teller ikke. Koppen blir stående, og ballen er brukt.",
+    description: "Motstanderens neste treff teller ikke. Koppen blir stående.",
   },
   {
     id: "double-cup",
     category: "defense",
     title: "Dobbel kopp",
     description:
-      "Sett en ekstra kopp oppå en av dine. Første treff fjerner bare den øverste. Den under står til neste treff.",
+      "Sett en ekstra kopp oppå en av dine. Første treff tar bare den øverste.",
   },
   {
     id: "one-ball-less",
     category: "defense",
     title: "Ett kast mindre",
-    description: "Motstanderlaget får ett kast mindre denne runden.",
+    description: "Motstanderen får én ball mindre neste gang de kaster.",
   },
   {
     id: "lid",
     category: "defense",
     title: "Lokket",
     description:
-      "Legg et lokk eller en serviett over én av dine kopper. Første treff tar bare av lokket. Koppen står til neste treff.",
+      "Legg et lokk eller en serviett over en av koppene dine. Første treff tar bare lokket.",
   },
   {
     id: "var",
     category: "defense",
     title: "VAR",
     description:
-      "Motstanderens neste ball i en kopp teller ikke. De får kaste den ballen på nytt.",
+      "Motstanderens neste treff teller ikke. De kaster ballen på nytt.",
   },
   {
     id: "one-up",
     category: "defense",
     title: "Ekstra kopp",
-    description: "Sett tilbake én kopp du allerede har mistet.",
+    description: "Sett tilbake én kopp du har mistet.",
   },
   {
     id: "goalkeeper",
     category: "defense",
     title: "Målvakt",
-    description:
-      "Du får bruke hånden én gang og slå bort ballen før den går i koppen.",
+    description: "Du får slå bort én ball med hånden.",
   },
   {
     id: "relocate",
     category: "defense",
     title: "Flytt",
-    description:
-      "Før motstanderen kaster, flytt én av dine kopper. Den må fortsatt stå inntil en annen kopp.",
+    description: "Flytt én av koppene dine. Den må stå inntil en annen kopp.",
   },
   {
     id: "jackpot",
     category: "chaos",
     title: "Jackpot",
     description:
-      "Be motstanderen peke på én kopp. Treffer du den, fjerner du den og én kopp til.",
+      "Motstanderen peker på en kopp. Treffer du den, fjerner du den og én til.",
   },
   {
     id: "steal",
     category: "chaos",
     title: "Stjel",
-    description: "Ta én ball fra motstanderen denne runden, og kast den selv.",
+    description:
+      "Ta én ball fra motstanderen neste gang de kaster. Du kaster den selv.",
   },
   {
     id: "colors",
     category: "chaos",
     title: "Fargekast",
     description:
-      "Si en farge før du kaster. Treffer du en kopp i den fargen, fjerner du alle kopper med samme farge.",
+      "Si en farge og kast. Treffer du den fargen, fjerner du alle koppene i den fargen.",
   },
   {
     id: "challenge-leader",
     category: "chaos",
     title: "Utfordre",
     description:
-      "Velg én spiller på det andre laget. Dere kaster annenhver ball. Den som treffer først, fjerner koppen.",
+      "Velg én på det andre laget. Dere kaster annenhver ball til én treffer. Det treffet teller.",
   },
   {
     id: "formation",
     category: "chaos",
     title: "Formasjon",
-    description:
-      "Stokk om på dine egne kopper. De må fortsatt stå samlet, så hver kopp rører en annen.",
+    description: "Flytt om på koppene dine. Alle må stå inntil en annen kopp.",
   },
   {
     id: "wager",
     category: "chaos",
     title: "Veddemål",
     description:
-      "Motstanderen skjuler 1–5 fingre bak ryggen. Du gjetter. Riktig: du fjerner én av deres kopper. Feil: de fjerner én av dine.",
+      "Motstanderen holder 1–5 fingre bak ryggen. Gjett antallet. Riktig: fjern én kopp hos dem. Feil: de fjerner én hos deg.",
   },
   {
     id: "blind-move",
     category: "chaos",
     title: "Blindflytt",
     description:
-      "Motstanderlaget lukker øynene. Du flytter én av koppene deres. Så kaster du.",
+      "Motstanderen lukker øynene. Flytt én av koppene deres. Så kaster du.",
   },
   {
     id: "puppet",
     category: "chaos",
     title: "Dukkefører",
     description:
-      "To på motstanderlaget kaster neste ball sammen. Den ene holder ballen, den andre styrer armen.",
+      "To på motstanderlaget kaster neste ball sammen. Én holder ballen, én styrer armen.",
   },
   {
     id: "backwards-throw",
     category: "debuff",
     title: "Baklengs",
-    description: "Motstanderen snur ryggen til bordet og kaster neste ball derfra.",
+    description: "Motstanderen kaster neste ball med ryggen mot bordet.",
   },
   {
     id: "color-only",
     category: "debuff",
     title: "Kun farge",
     description:
-      "Velg en farge. Denne runden teller bare treff i kopper med den fargen.",
+      "Velg en farge. Neste gang motstanderen kaster, teller bare treff i den fargen.",
   },
   {
     id: "wrong-hand",
     category: "debuff",
     title: "Feil hånd",
-    description: "Motstanderen må kaste med den hånden de ikke pleier å bruke.",
+    description:
+      "Motstanderen kaster med den andre hånden neste gang de kaster.",
   },
   {
     id: "sit",
     category: "debuff",
     title: "Sitt",
     description:
-      "Motstanderen må sitte på en stol eller på gulvet når de kaster denne runden.",
+      "Motstanderen må sitte neste gang de kaster. På stol eller gulv.",
   },
   {
     id: "bounce-debuff",
     category: "debuff",
     title: "Fem sprett",
     description:
-      "Kastet teller bare hvis ballen spretter fem ganger i bordet før den treffer.",
+      "Motstanderens neste ball må sprette fem ganger i bordet for å telle.",
   },
   {
     id: "distance-shooting",
     category: "debuff",
     title: "Langkast",
     description:
-      "Motstanderen tar to lange steg ut til siden og kaster derfra denne runden.",
+      "Motstanderen tar to store steg til siden og kaster derfra neste gang.",
   },
   {
     id: "eyes-closed",
     category: "debuff",
     title: "Lukk øynene",
-    description: "Motstanderen kaster neste ball med begge øynene lukket.",
+    description: "Motstanderen kaster neste ball med lukkede øyne.",
   },
   {
     id: "christmas-song",
     category: "debuff",
     title: "Julesang",
     description:
-      "Motstanderen må synge minst én linje av en julesang mens ballen er i lufta. Uten sang teller ikke treffet.",
+      "Motstanderen må synge en julesang mens de kaster neste gang. Ingen sang, ingen treff.",
   },
   {
     id: "brand-shout",
     category: "debuff",
     title: "Elbilmerke",
     description:
-      "Motstanderen må rope et elbilmerke før ballen slippes. Ellers teller ikke kastet.",
+      "Motstanderen må rope et elbilmerke før hvert kast neste gang. Ingen rop, ingen treff.",
   },
 ];
 
