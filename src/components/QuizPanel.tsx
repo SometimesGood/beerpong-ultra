@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { QUIZ_TOPIC_LABELS, type QuizQuestion } from "@/lib/quiz";
 
@@ -65,13 +66,16 @@ export const QuizPanel = ({
           {question.question}
         </h2>
 
-        {question.emoji ? (
-          <p
-            aria-hidden="true"
-            className="mt-6 text-center text-[9rem] leading-none sm:text-[12rem]"
-          >
-            {question.emoji}
-          </p>
+        {question.flag ? (
+          <Image
+            src={`/flags/${question.flag}.svg`}
+            alt="Flagget det spørres om"
+            width={640}
+            height={480}
+            unoptimized
+            priority
+            className="mx-auto mt-6 h-auto max-h-[34vh] w-full max-w-md rounded-lg object-contain shadow-lg shadow-black/40"
+          />
         ) : null}
 
         {isAnswerVisible ? (

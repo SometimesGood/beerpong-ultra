@@ -12,7 +12,8 @@ export type QuizQuestion = {
   id: string;
   topic: QuizTopic;
   question: string;
-  emoji?: string;
+  /** Landskode for et flagg i public/flags, for eksempel "np". */
+  flag?: string;
   answer: string;
   hostNote?: string;
 };
@@ -289,14 +290,14 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-japan",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇯🇵",
+    flag: "jp",
     answer: "Japan",
   },
   {
     id: "flag-brazil",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇧🇷",
+    flag: "br",
     answer: "Brasil",
     hostNote: "Teksten betyr «Orden og fremskritt».",
   },
@@ -304,7 +305,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-iceland",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇮🇸",
+    flag: "is",
     answer: "Island",
     hostNote: "Norge har rødt flagg med blått kors. Island er motsatt.",
   },
@@ -312,7 +313,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-ireland",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇮🇪",
+    flag: "ie",
     answer: "Irland",
     hostNote: "Grønt ved stanga. Elfenbenskysten har oransje ved stanga.",
   },
@@ -320,7 +321,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-ivory-coast",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇨🇮",
+    flag: "ci",
     answer: "Elfenbenskysten",
     hostNote: "Godta Côte d'Ivoire. Ikke Irland, som har grønt ved stanga.",
   },
@@ -328,7 +329,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-switzerland",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇨🇭",
+    flag: "ch",
     answer: "Sveits",
     hostNote:
       "Ett av bare to kvadratiske nasjonalflagg. Det andre er Vatikanstatens.",
@@ -337,7 +338,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-south-korea",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇰🇷",
+    flag: "kr",
     answer: "Sør-Korea",
     hostNote: "Bare Korea holder ikke. Det må være Sør.",
   },
@@ -345,14 +346,14 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-portugal",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇵🇹",
+    flag: "pt",
     answer: "Portugal",
   },
   {
     id: "flag-new-zealand",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇳🇿",
+    flag: "nz",
     answer: "New Zealand",
     hostNote: "Fire røde stjerner. Australia har seks hvite.",
   },
@@ -360,7 +361,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-estonia",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇪🇪",
+    flag: "ee",
     answer: "Estland",
     hostNote: "Blått, svart og hvitt.",
   },
@@ -368,7 +369,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-nepal",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇳🇵",
+    flag: "np",
     answer: "Nepal",
     hostNote: "Det eneste nasjonalflagget som ikke er firkantet.",
   },
@@ -376,7 +377,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     id: "flag-cyprus",
     topic: "flagg",
     question: "Hvilket land har dette flagget?",
-    emoji: "🇨🇾",
+    flag: "cy",
     answer: "Kypros",
     hostNote: "Kartet over øya står på flagget.",
   },

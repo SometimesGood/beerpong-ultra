@@ -68,20 +68,20 @@ Alle 58 spørsmålene i quizen. Spørsmålene står i `src/lib/quiz.ts`, og denn
 
 ## Flagg (12)
 
-| #   | Spørsmål                           | Svar                | Notat til programlederen                                               |
-| --- | ---------------------------------- | ------------------- | ---------------------------------------------------------------------- |
-| 1   | Hvilket land har dette flagget? 🇯🇵 | **Japan**           |                                                                        |
-| 2   | Hvilket land har dette flagget? 🇧🇷 | **Brasil**          | Teksten betyr «Orden og fremskritt».                                   |
-| 3   | Hvilket land har dette flagget? 🇮🇸 | **Island**          | Norge har rødt flagg med blått kors. Island er motsatt.                |
-| 4   | Hvilket land har dette flagget? 🇮🇪 | **Irland**          | Grønt ved stanga. Elfenbenskysten har oransje ved stanga.              |
-| 5   | Hvilket land har dette flagget? 🇨🇮 | **Elfenbenskysten** | Godta Côte d'Ivoire. Ikke Irland, som har grønt ved stanga.            |
-| 6   | Hvilket land har dette flagget? 🇨🇭 | **Sveits**          | Ett av bare to kvadratiske nasjonalflagg. Det andre er Vatikanstatens. |
-| 7   | Hvilket land har dette flagget? 🇰🇷 | **Sør-Korea**       | Bare Korea holder ikke. Det må være Sør.                               |
-| 8   | Hvilket land har dette flagget? 🇵🇹 | **Portugal**        |                                                                        |
-| 9   | Hvilket land har dette flagget? 🇳🇿 | **New Zealand**     | Fire røde stjerner. Australia har seks hvite.                          |
-| 10  | Hvilket land har dette flagget? 🇪🇪 | **Estland**         | Blått, svart og hvitt.                                                 |
-| 11  | Hvilket land har dette flagget? 🇳🇵 | **Nepal**           | Det eneste nasjonalflagget som ikke er firkantet.                      |
-| 12  | Hvilket land har dette flagget? 🇨🇾 | **Kypros**          | Kartet over øya står på flagget.                                       |
+| #   | Spørsmål                                    | Svar                | Notat til programlederen                                               |
+| --- | ------------------------------------------- | ------------------- | ---------------------------------------------------------------------- |
+| 1   | Hvilket land har dette flagget? (flagg: jp) | **Japan**           |                                                                        |
+| 2   | Hvilket land har dette flagget? (flagg: br) | **Brasil**          | Teksten betyr «Orden og fremskritt».                                   |
+| 3   | Hvilket land har dette flagget? (flagg: is) | **Island**          | Norge har rødt flagg med blått kors. Island er motsatt.                |
+| 4   | Hvilket land har dette flagget? (flagg: ie) | **Irland**          | Grønt ved stanga. Elfenbenskysten har oransje ved stanga.              |
+| 5   | Hvilket land har dette flagget? (flagg: ci) | **Elfenbenskysten** | Godta Côte d'Ivoire. Ikke Irland, som har grønt ved stanga.            |
+| 6   | Hvilket land har dette flagget? (flagg: ch) | **Sveits**          | Ett av bare to kvadratiske nasjonalflagg. Det andre er Vatikanstatens. |
+| 7   | Hvilket land har dette flagget? (flagg: kr) | **Sør-Korea**       | Bare Korea holder ikke. Det må være Sør.                               |
+| 8   | Hvilket land har dette flagget? (flagg: pt) | **Portugal**        |                                                                        |
+| 9   | Hvilket land har dette flagget? (flagg: nz) | **New Zealand**     | Fire røde stjerner. Australia har seks hvite.                          |
+| 10  | Hvilket land har dette flagget? (flagg: ee) | **Estland**         | Blått, svart og hvitt.                                                 |
+| 11  | Hvilket land har dette flagget? (flagg: np) | **Nepal**           | Det eneste nasjonalflagget som ikke er firkantet.                      |
+| 12  | Hvilket land har dette flagget? (flagg: cy) | **Kypros**          | Kartet over øya står på flagget.                                       |
 
 ## Hverdag (4)
 
